@@ -1,0 +1,31 @@
+categorie,nom,description,prix,badge
+Boissons espresso,Espresso,"Un café court et intense, à la crème noisette.",2.20,
+Boissons espresso,Café noir,"Un espresso allongé à l'eau chaude, plus doux et plus long en bouche.",2.50,
+Boissons espresso,Cappuccino,"Espresso, lait chaud et mousse épaisse, saupoudré de cacao.",3.80,Populaire
+Boissons espresso,Latte vanille,"Double espresso, grand lait velouté et sirop de vanille.",4.50,
+Boissons espresso,Flat white,"Double espresso ristretto et lait finement texturé, servi en petite tasse.",4.00,
+Boissons espresso,Mocha,"Espresso, chocolat noir fondu et lait chaud, garni de copeaux de chocolat.",4.20,Coup de cœur de la maison
+Boissons espresso,Macchiato,"Un espresso marqué d'une cuillère de mousse de lait.",2.60,
+Boissons espresso,Café viennois,"Espresso allongé, chantilly et cacao en poudre.",4.30,
+Boissons espresso,Latte noisette,"Double espresso, lait velouté et sirop de noisette.",4.50,Nouveau
+Pâtisseries,Croissant au beurre,"Feuilletage croustillant et cœur moelleux, au beurre.",1.80,Populaire
+Pâtisseries,Pain au chocolat,"Pâte feuilletée au beurre et deux barres de chocolat noir.",2.00,
+Pâtisseries,Cookie chocolat noisette,"Bords croustillants, centre fondant, pépites de chocolat et noisettes torréfiées.",2.80,
+Pâtisseries,Cheesecake au citron,"Crème onctueuse au citron sur un fond de biscuit croquant.",5.20,Coup de cœur de la maison
+Pâtisseries,Banana bread,"Cake moelleux à la banane et aux noix, servi tiède.",3.50,
+Pâtisseries,Muffin aux myrtilles,"Cake individuel moelleux, garni de myrtilles.",3.20,
+Pâtisseries,Tarte aux pommes,"Pâte croustillante, compote et fines tranches de pommes dorées.",4.50,
+Pâtisseries,Brownie aux noix de pécan,"Chocolat noir, cœur fondant et éclats de noix de pécan.",3.60,Populaire
+Sandwichs,Croque-monsieur,"Pain de mie grillé, jambon blanc, emmental fondu et béchamel.",7.50,Populaire
+Sandwichs,Focaccia mozzarella pesto,"Mozzarella, tomates, roquette et pesto au basilic.",7.90,
+Sandwichs,Bagel au saumon fumé,"Saumon fumé, fromage frais à l'aneth, concombre et citron.",8.90,Coup de cœur de la maison
+Sandwichs,Club poulet avocat,"Poulet rôti, avocat, salade croquante et sauce au yaourt.",8.50,
+Sandwichs,Croque-madame,"Notre croque-monsieur, surmonté d'un œuf au plat.",8.50,
+Sandwichs,Wrap falafel houmous,"Falafels, houmous, crudités et sauce au citron.",7.90,Nouveau
+Boissons fraîches,Café glacé,"Double espresso versé sur glace, légèrement sucré.",3.90,
+Boissons fraîches,Latte glacé au caramel,"Espresso, lait froid, glaçons et sauce au caramel.",4.90,Populaire
+Boissons fraîches,Cold brew,"Café infusé à froid pendant 16 heures, rond et peu amer.",4.50,
+Boissons fraîches,Citronnade à la menthe,"Citron pressé, menthe fraîche et eau pétillante.",4.20,
+Boissons fraîches,Thé glacé à la pêche,"Thé noir infusé, pêche et une pointe de citron.",4.00,
+Boissons fraîches,Frappé au chocolat,"Lait, chocolat et glace pilée, avec une touche de chantilly.",5.20,
+Boissons fraîches,Matcha latte glacé,"Thé matcha fouetté, lait froid et glaçons.",5.00,Nouveau
